@@ -5,7 +5,7 @@ This page will list the learning objectives of my new two-hour "AI tools for Cen
 This session equips central bank professionals to use modern AI tools with discipline, clarity, and with institutional safeguards in place. The emphasis is on practicality: how to achieve real productivity gains in analysis, writing, and support-supervision tasks while protecting confidentiality, preserving accountability, and avoiding brittle decision-making.
 
 By the end of the session, participants will be able to
-1.  Use AI tools effectively for core central bank work.
+1.  _**Use AI tools effectively for core central bank work.**_
 
 Translate a policy or supervisory question into a clear AI task statement, including scope, constraints, and success criteria.
 
@@ -15,7 +15,7 @@ Use AI to accelerate literature scans, meeting preparation, and the synthesis of
 
 Apply AI assistance to coding and data workflows, including debugging, documentation, and the generation of testable pseudocode, without delegating judgment.
 
-2.  Design prompts that are reliable, auditable, and fit for policy settings.
+2. _** Design prompts that are reliable, auditable, and fit for policy settings.**_
 
 Write prompts that specify role, context, data boundaries, and output format to reduce ambiguity and improve reproducibility.
 
@@ -25,7 +25,7 @@ Request outputs that are inherently easier to verify, including assumption lists
 
 Recognise when a task is unsuitable for AI assistance, including cases where hidden data or institutional discretion is central.
 
-3.  Evaluate AI outputs with a central banker’s standard of evidence.
+3.  _**Evaluate AI outputs with a central banker’s standard of evidence.**_
 
 Distinguish plausible text from reliable analysis, and apply verification habits that match the stakes of the decision.
 
@@ -35,7 +35,7 @@ Triangulate AI outputs using primary sources, internal data, and basic robustnes
 
 Decide when to treat AI as a drafting aid versus an analytical partner, and when to stop and revert to conventional workflows.
 
-4.  Use AI within confidentiality, governance, and operational risk constraints
+4.  _**Use AI within confidentiality, governance, and operational risk constraints**_
 
 Classify information before use, and apply do-not-share rules for sensitive or market-moving content.
 
@@ -45,7 +45,7 @@ Identify governance requirements for responsible adoption, including audit trail
 
 Explain to colleagues and stakeholders how AI was used in a workflow without obscuring responsibility or weakening trust.
 
-5.  Map high-value use cases to central bank mandates
+5.  _**Map high-value use cases to central bank mandates**_
 
 Identify near-term applications for monetary policy, financial stability, research, markets, payment systems, and supervision functions.
 
